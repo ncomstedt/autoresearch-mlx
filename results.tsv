@@ -6,3 +6,4 @@ ba6ebf6	1.716391	21.2	keep	baseline (mar13) - user: nco
 a99fa23	1.391992	21.2	keep	reduce TOTAL_BATCH_SIZE to 2^15
 01c9e90	1.429822	21.2	discard	increase WEIGHT_DECAY to 0.4
 56b5ab7	1.470631	21.2	discard	add 5% WARMUP_RATIO
+2000aa6	1.461395	21.2	discard	increase UNEMBEDDING_LR to 0.006
