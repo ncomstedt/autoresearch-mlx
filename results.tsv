@@ -22,3 +22,4 @@ d961580	1.399157	18.6	discard	increase SCALAR_LR to 0.7
 b690e74	1.376629	18.6	discard	increase EMBEDDING_LR to 1.0
 378c320	1.384798	18.6	discard	reduce TOTAL_BATCH_SIZE to 2^14 (DEVICE_BATCH_SIZE=8)
 6120f0b	1.399996	18.6	discard	increase SCALAR_LR to 0.6
+ef5551e	1.407707	18.6	discard	increase WEIGHT_DECAY to 0.3
