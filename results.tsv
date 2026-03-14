@@ -10,3 +10,4 @@ a99fa23	1.391992	21.2	keep	reduce TOTAL_BATCH_SIZE to 2^15
 9b8b54c	1.386184	21.2	keep	increase EMBEDDING_LR to 0.8
 3fd8224	1.396544	21.2	discard	change WINDOW_PATTERN to LLLL
 6a93889	1.379711	21.2	keep	increase FINAL_LR_FRAC to 0.1
+1abb824	1.414339	21.2	discard	increase MATRIX_LR to 0.04
