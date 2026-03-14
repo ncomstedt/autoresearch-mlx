@@ -24,3 +24,4 @@ b690e74	1.376629	18.6	discard	increase EMBEDDING_LR to 1.0
 6120f0b	1.399996	18.6	discard	increase SCALAR_LR to 0.6
 ef5551e	1.407707	18.6	discard	increase WEIGHT_DECAY to 0.3
 384331f	1.412585	18.6	discard	increase WARMDOWN_RATIO to 0.7
+e12a5c8	1.385375	18.6	discard	increase MATRIX_LR to 0.035
