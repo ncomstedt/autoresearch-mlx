@@ -1,3 +1,5 @@
 commit	val_bpb	memory_gb	status	description
 ba6ebf6	1.716391	21.2	keep	baseline (mar13) - user: nco
 625e4f9	1.580701	21.2	keep	SiLU activation in MLP
+264691e	1.809449	23.8	discard	Increase ASPECT_RATIO to 96
+1010c81	1.559106	21.2	keep	reduce MATRIX_LR to 0.03
