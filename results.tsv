@@ -3,3 +3,6 @@ ba6ebf6	1.716391	21.2	keep	baseline (mar13) - user: nco
 625e4f9	1.580701	21.2	keep	SiLU activation in MLP
 264691e	1.809449	23.8	discard	Increase ASPECT_RATIO to 96
 1010c81	1.559106	21.2	keep	reduce MATRIX_LR to 0.03
+a99fa23	1.391992	21.2	keep	reduce TOTAL_BATCH_SIZE to 2^15
+01c9e90	1.429822	21.2	discard	increase WEIGHT_DECAY to 0.4
+56b5ab7	1.470631	21.2	discard	add 5% WARMUP_RATIO
