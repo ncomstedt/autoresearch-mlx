@@ -18,3 +18,4 @@ c40938f	1.372957	18.6	keep	increase UNEMBEDDING_LR to 0.008 (ASPECT_RATIO=32)
 967a2f9	1.424885	21.2	discard	increase DEPTH to 5 (ASPECT_RATIO=32)
 f616d87	1.372151	18.6	keep	change WINDOW_PATTERN to SSSS
 d961580	1.399157	18.6	discard	increase SCALAR_LR to 0.7
+0ada6db	1.401770	18.6	discard	decrease MATRIX_LR to 0.025
