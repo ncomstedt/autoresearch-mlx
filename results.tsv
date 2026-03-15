@@ -33,3 +33,4 @@ c478176	1.416051	18.6	discard	change ADAM_BETAS to (0.9, 0.95)
 4ac2eb1	1.399390	18.6	discard	increase FINAL_LR_FRAC to 0.15
 9edbe8c	1.396010	18.6	discard	decrease WARMDOWN_RATIO to 0.3
 fc1a35b	1.386184	18.6	discard	add 2% WARMUP_RATIO
+a28e7d8	1.374311	18.6	discard	decrease WEIGHT_DECAY to 0.1
