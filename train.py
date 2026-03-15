@@ -357,7 +357,7 @@ class AdamW:
 
 # Model architecture
 ASPECT_RATIO = 32
-HEAD_DIM = 128
+HEAD_DIM = 256
 WINDOW_PATTERN = "SSSS"
 
 # v0.1: AdamW only. Muon port is future work.
