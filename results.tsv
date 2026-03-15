@@ -26,3 +26,4 @@ ef5551e	1.407707	18.6	discard	increase WEIGHT_DECAY to 0.3
 384331f	1.412585	18.6	discard	increase WARMDOWN_RATIO to 0.7
 e12a5c8	1.385375	18.6	discard	increase MATRIX_LR to 0.035
 2fab931	1.481578	21.2	discard	increase HEAD_DIM to 256
+78cd8c5	1.409728	18.6	discard	increase SCALAR_LR to 0.55
