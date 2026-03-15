@@ -28,3 +28,4 @@ e12a5c8	1.385375	18.6	discard	increase MATRIX_LR to 0.035
 2fab931	1.481578	21.2	discard	increase HEAD_DIM to 256
 78cd8c5	1.409728	18.6	discard	increase SCALAR_LR to 0.55
 147ca92	1.402372	18.6	discard	decrease EMBEDDING_LR back to 0.7
+aebd7e4	1.393823	18.6	discard	increase UNEMBEDDING_LR to 0.01
