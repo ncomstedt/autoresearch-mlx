@@ -41,3 +41,4 @@ f0cb26e	1.433908	19.9	discard	increase HEAD_DIM to 192
 3f3fe86	1.391103	19.2	discard	decrease MATRIX_LR to 0.02 (HEAD_DIM=160)
 980b497	1.370527	19.2	discard	decrease SCALAR_LR to 0.4
 9ebcc00	1.490705	21.2	discard	ASPECT_RATIO=48, HEAD_DIM=128
+4f0e572	1.372548	19.2	discard	increase MATRIX_LR to 0.035 (HEAD_DIM=160)
