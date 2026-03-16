@@ -37,3 +37,4 @@ a28e7d8	1.374311	18.6	discard	decrease WEIGHT_DECAY to 0.1
 7cfbebf	1.390614	18.6	discard	increase EMBEDDING_LR to 0.9
 aad9b45	1.377994	18.6	discard	increase UNEMBEDDING_LR to 0.009
 663136a	1.362352	19.2	keep	increase HEAD_DIM to 160
+f0cb26e	1.433908	19.9	discard	increase HEAD_DIM to 192
