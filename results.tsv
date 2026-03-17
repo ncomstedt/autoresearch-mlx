@@ -44,3 +44,4 @@ f0cb26e	1.433908	19.9	discard	increase HEAD_DIM to 192
 4f0e572	1.372548	19.2	discard	increase MATRIX_LR to 0.035 (HEAD_DIM=160)
 2bd557b	1.397846	19.2	discard	increase FINAL_LR_FRAC to 0.12
 b128f90	1.368353	19.2	discard	add 2% WARMUP_RATIO (HEAD_DIM=160)
+d349ee2	1.362491	19.2	keep	decrease WEIGHT_DECAY to 0.15 (HEAD_DIM=160)
