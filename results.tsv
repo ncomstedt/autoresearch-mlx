@@ -48,3 +48,4 @@ d349ee2	1.362491	19.2	keep	decrease WEIGHT_DECAY to 0.15 (HEAD_DIM=160)
 8e19223	1.367184	19.2	discard	increase EMBEDDING_LR to 0.85
 fb776c2	1.369616	19.2	discard	increase SCALAR_LR to 0.52
 d4c641b	1.379219	19.6	discard	increase HEAD_DIM to 176
+a22f0f0	1.376374	19.2	discard	change UNEMBEDDING_LR to 0.007
