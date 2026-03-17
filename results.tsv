@@ -50,3 +50,4 @@ fb776c2	1.369616	19.2	discard	increase SCALAR_LR to 0.52
 d4c641b	1.379219	19.6	discard	increase HEAD_DIM to 176
 a22f0f0	1.376374	19.2	discard	change UNEMBEDDING_LR to 0.007
 3e1e1c2	1.390069	19.2	discard	increase SCALAR_LR to 1.0
+3b2666f	1.506197	19.3	discard	increase TOTAL_BATCH_SIZE to 2^16 (HEAD_DIM=160)
